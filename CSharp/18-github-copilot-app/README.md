@@ -10,7 +10,7 @@ run in parallel without editing the same source or test files.
 
 ## Prerequisites
 
-- .NET 8 SDK or later
+- .NET 10 SDK or later
 - Git installed and this repository cloned locally
 - GitHub Copilot app installed on Windows or macOS
 - An active GitHub Copilot subscription and a signed-in GitHub account
