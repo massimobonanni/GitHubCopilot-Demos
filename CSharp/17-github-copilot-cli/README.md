@@ -6,7 +6,7 @@ This starter demonstrates an end-to-end coding task from the terminal. The
 
 ## Prerequisites
 
-- .NET 8 SDK or later
+- .NET 10 SDK or later
 - PowerShell 6+ on Windows
 - An active GitHub Copilot subscription with Copilot CLI enabled
 - GitHub Copilot CLI installed:

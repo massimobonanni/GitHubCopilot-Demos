@@ -3,7 +3,7 @@
 Each folder contains a self-contained C# example designed to showcase a specific
 Copilot capability during a live session.
 
-> **Prerequisites:** .NET 8+, VS Code with GitHub Copilot & C# Dev Kit extensions, `xUnit` for test generation.
+> **Prerequisites:** .NET 10+, VS Code with GitHub Copilot & C# Dev Kit extensions, `xUnit` for test generation.
 
 ---
 
